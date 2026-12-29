@@ -15,7 +15,7 @@ The browser preview handles XML inspection and comparison. Local validation requ
 
 ## Pricing
 
-The website lists one-time Personal, Company and CI options and Stripe checkout. Review the current price and payment details before purchasing.
+The website lists one-time Personal, Company and CI options and Stripe checkout. All tiers currently receive the same application; licence terms have not yet been published. Review the current price and payment details before purchasing.
 
 ## Feedback
 
