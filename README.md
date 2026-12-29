@@ -2,7 +2,7 @@
 
 Local-first XRechnung regression workbench for developers, QA teams and accountants debugging e-invoices.
 
-[Open CIUScope](https://ciuscope.onrender.com/) · [XRechnung and KoSIT troubleshooting guide](https://ciuscope.onrender.com/guides/xrechnung-validation)
+[Open CIUScope](https://ciuscope.onrender.com/) · [XRechnung and KoSIT troubleshooting guide](https://ciuscope.onrender.com/guides/xrechnung-validation) · [Regression checklist](https://gist.github.com/jjurcys/c0c0fc3fcd32d662a62b06ac23b23495)
 
 ## What it does
 
